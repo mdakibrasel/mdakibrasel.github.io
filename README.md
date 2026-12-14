@@ -37,6 +37,14 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 <table>
   <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/00_nao_live_hero.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/00_nao_live_hero.png" alt="Live NAO robot on the ORBIT ROS dock" width="900">
+      </a>
+      <br><strong>Live NAO hero view</strong>
+    </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/01_architecture.svg">
         <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/01_architecture.svg" alt="ORBIT ROS architecture" width="420">
