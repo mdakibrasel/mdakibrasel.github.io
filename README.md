@@ -108,6 +108,14 @@ A research project exploring how an LLM-based agent can interact with a robot si
       <br><strong>Live cleaning task</strong>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/10_live_full_house.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/10_live_full_house.png?v=20261214T0349Z" alt="Live full-house ORBIT ROS overview" width="900">
+      </a>
+      <br><strong>Live full-house overview</strong>
+    </td>
+  </tr>
 </table>
 
 
