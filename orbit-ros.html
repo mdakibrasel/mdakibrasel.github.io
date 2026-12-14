@@ -12,11 +12,11 @@
 <meta property="og:title" content="ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots">
 <meta property="og:description" content="A simulation-focused research prototype connecting AI clients to a Webots NAO through typed MCP tools, deterministic validation and guarded execution.">
 <meta property="og:url" content="https://mdakibrasel.github.io/orbit-ros.html">
-<meta property="og:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png">
+<meta property="og:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots">
 <meta name="twitter:description" content="Architecture, safety model, memory, evaluation evidence and limitations of ORBIT ROS.">
-<meta name="twitter:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png">
+<meta name="twitter:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png">
 <link rel="canonical" href="https://mdakibrasel.github.io/orbit-ros.html">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="shortcut icon" href="favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <title>ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots — Md Akib Rasel</title>
@@ -35,10 +35,10 @@
       "mainEntityOfPage":"https://mdakibrasel.github.io/orbit-ros.html",
       "author":{"@id":"https://mdakibrasel.github.io/#person"},
       "publisher":{"@id":"https://mdakibrasel.github.io/#person"},
-      "image":"https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png",
+      "image":"https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png",
       "about":["LLM-based robot control","Model Context Protocol","Webots","Humanoid robotics","Robot safety validation"],
       "inLanguage":"en",
-      "dateModified":"2026-12-07"
+      "dateModified":"2026-12-14"
     },
     {
       "@type":"BreadcrumbList",
@@ -69,7 +69,7 @@
 <div class="project-links"><a href="https://github.com/mdakibrasel/ORBIT_ROS" target="_blank" rel="noopener">Source code ↗</a><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture notes ↗</a><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/benchmarks/benchmark-results.md" target="_blank" rel="noopener">Benchmark evidence ↗</a></div>
 </div></section>
 <section class="page-content"><div class="container">
-<figure class="panel"><img src="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png" alt="NAO humanoid inside the furnished ORBIT ROS Webots house simulation" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption class="status-note">Webots simulation environment. This image documents the scene; it is not, by itself, evidence of successful task execution.</figcaption></figure>
+<figure class="panel"><img src="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png" alt="Latest ORBIT ROS verified cleaning task screenshot" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption class="status-note">Latest recorded cleaning screenshot from 10 December 2026. It documents the recorded scene and outcome without extending the claim beyond the experiment record.</figcaption></figure>
 
 <article class="panel"><p class="section-kicker">01 / RESEARCH PROBLEM</p><h2>How can natural-language goals be translated into robot actions without giving an LLM unrestricted control?</h2>
 <p class="about-copy">Language models can interpret instructions and select tools, but a generated action should not be treated as inherently valid or safe. ORBIT explores an architecture in which the model proposes actions through a typed interface while deterministic software validates arguments, checks preconditions and mediates motion before it reaches the simulator.</p>
