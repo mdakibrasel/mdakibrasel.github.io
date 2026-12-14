@@ -39,9 +39,9 @@ A research project exploring how an LLM-based agent can interact with a robot si
   <tr>
     <td align="center" colspan="2">
       <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/11_full_house_clean.png">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/11_full_house_clean.png?v=20261214T0713Z" alt="Live wide-angle view of the ORBIT ROS house with the NAO at its dock" width="900">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/11_full_house_clean.png?v=20261214T0713Z" alt="3D overview of ORBIT ROS showing the living room, kitchen, bathroom and bedroom, with the NAO at its dock" width="900">
       </a>
-      <br><strong>Live full-house view</strong>
+      <br><strong>Live four-room 3D view</strong>
     </td>
   </tr>
   <tr>
@@ -111,9 +111,9 @@ A research project exploring how an LLM-based agent can interact with a robot si
   <tr>
     <td align="center" colspan="2">
       <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/11_full_house_clean.png">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/11_full_house_clean.png?v=20261214T0713Z" alt="Clean wide-angle live ORBIT ROS house overview" width="900">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/11_full_house_clean.png?v=20261214T0713Z" alt="ORBIT ROS 3D overview showing all four rooms" width="900">
       </a>
-      <br><strong>Live full-house overview</strong>
+      <br><strong>Live four-room 3D overview</strong>
     </td>
   </tr>
 </table>
