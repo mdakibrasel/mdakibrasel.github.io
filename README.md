@@ -86,6 +86,28 @@ A research project exploring how an LLM-based agent can interact with a robot si
       <br><strong>Cleaning task completion</strong>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/07_live_grasp.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/07_live_grasp.png" alt="Live ORBIT ROS grasp" width="420">
+      </a>
+      <br><strong>Live box grasp</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/08_live_placed.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/08_live_placed.png" alt="Live ORBIT ROS placement" width="420">
+      </a>
+      <br><strong>Live box placement</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/09_live_cleaning.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/09_live_cleaning.png" alt="Live ORBIT ROS cleaning" width="900">
+      </a>
+      <br><strong>Live cleaning task</strong>
+    </td>
+  </tr>
 </table>
 
 
