@@ -136,8 +136,15 @@
 </ul>
 <p class="cv-note">Repository: <a href="https://github.com/mdakibrasel/ORBIT_ROS">github.com/mdakibrasel/ORBIT_ROS</a></p>
 <p class="cv-role">SmartPark — Smart Parking System Concept & Dashboard</p>
-<p class="cv-meta">Academic project · FastAPI, SQLite, web dashboard; ESP32 / ultrasonic sensing planned</p>
-<p>For this academic project, my contributions included the system concept and architecture, the front-end dashboard, the backend API, SQLite data handling and documentation. The front end and backend are still in development; integration of the ESP32 and ultrasonic sensor is pending. No experimental results are claimed.</p></section>
+<p class="cv-meta">Academic project · ESP32, ultrasonic sensors, FastAPI, SQLite, web dashboard</p>
+<p>For this academic project, I implemented the SmartPark proof of concept and documented the system architecture, hardware integration, backend API and dashboard. Ultrasonic readings are processed on the ESP32, confirmed by consecutive measurements and sent to FastAPI through HTTP. SQLite stores current occupancy and transition timestamps, while the browser dashboard displays current states, occupancy rate and recent activity.</p>
+<ul>
+<li>Implemented ESP32 sensor GPIO handling, state confirmation and HTTP updates.</li>
+<li>Implemented FastAPI endpoints for health, current spaces, individual-space state and transition history.</li>
+<li>Implemented SQLite change-only transition logging and a local browser dashboard.</li>
+<li>This is a local course prototype; it does not claim production deployment or physical-scale validation.</li>
+</ul>
+<p class="cv-note">Repository: <a href="https://github.com/mdakibrasel/SmartPark">github.com/mdakibrasel/SmartPark</a></p></section>
 <section class="cv-section"><h2>Professional Experience</h2>
 <p class="cv-role">Maintenance Engineer</p><p class="cv-meta">Alif Steel Mills Ltd. · Uttara, Dhaka, Bangladesh · Feb 2023 – Dec 2023</p>
 <ul><li>Supported planned maintenance shutdowns and routine maintenance activities.</li><li>Prepared and revised task procedures to improve workflow consistency and incorporate updated practices.</li><li>Completed assigned maintenance work in line with schedules and established procedures.</li></ul>

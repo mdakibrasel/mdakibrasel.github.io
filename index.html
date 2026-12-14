@@ -250,15 +250,18 @@
           <article class="project-card smart">
             <div class="project-topline"><span class="project-type">Smart City coursework · IoT</span><span class="project-index">PROJECT 02</span></div>
             <h3>SmartPark</h3>
-            <p class="summary">SmartPark is a concept for IoT-based parking occupancy monitoring, developed for the Smart City Services and Applications course.</p>
-            <p class="summary">My coursework contributions covered the project concept and system architecture, the front-end dashboard, the FastAPI backend, SQLite data handling, and documentation.</p>
+            <p class="summary">SmartPark is an IoT parking-occupancy prototype developed for the Smart City Services and Applications course.</p>
+            <a href="https://github.com/mdakibrasel/SmartPark" target="_blank" rel="noopener noreferrer" aria-label="Open SmartPark repository">
+              <img src="https://raw.githubusercontent.com/mdakibrasel/SmartPark/main/docs/smartpark-hardware.jpg" alt="SmartPark ESP32 and ultrasonic sensor prototype" loading="lazy" style="width:100%;height:auto;border-radius:12px;margin:20px 0">
+            </a>
+            <p class="summary">Ultrasonic sensors send confirmed occupancy readings through an ESP32 to a FastAPI backend. SQLite stores the current state and transition timestamps, while a browser dashboard displays occupancy, occupancy rate, and recent activity.</p>
             <ul>
-              <li>Dashboard and backend were partially developed, as recorded in the project presentation.</li>
-              <li>Integration of the ESP32 and ultrasonic sensor is still pending.</li>
-              <li>No experimental results are claimed. A fuller public project write-up is coming soon.</li>
+              <li>ESP32 HTTP integration with three predefined parking-space IDs.</li>
+              <li>FastAPI endpoints for current state, individual spaces, health, and transition history.</li>
+              <li>SQLite change-only history and a local browser dashboard.</li>
             </ul>
             <ul class="tag-list"><li>ESP32</li><li>Ultrasonic sensing</li><li>FastAPI</li><li>SQLite</li><li>IoT connectivity</li><li>Smart mobility</li></ul>
-            <div class="project-links"><a href="https://github.com/mdakibrasel?tab=repositories" target="_blank" rel="noopener noreferrer">More project work ↗</a></div>
+            <div class="project-links"><a href="https://github.com/mdakibrasel/SmartPark" target="_blank" rel="noopener noreferrer">SmartPark repository ↗</a><a href="https://github.com/mdakibrasel/SmartPark/blob/main/esp32/SmartPark.ino" target="_blank" rel="noopener noreferrer">ESP32 sketch ↗</a></div>
           </article>
         </div>
       </div>

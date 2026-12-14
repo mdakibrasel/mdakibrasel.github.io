@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Md Akib Rasel — Electrical Engineering; ORBIT ROS for LLM robot control; SmartPark IoT parking write-up coming soon, with personal work on its concept, dashboard, API, and documentation" width="100%">
+  <img src="./profile-banner.svg" alt="Md Akib Rasel — Electrical Engineering; ORBIT ROS humanoid robotics and SmartPark IoT parking prototype" width="100%">
 </p>
 
 <p align="center">
@@ -121,7 +121,24 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 ## Smart City coursework
 
-**SmartPark** — an IoT-based parking-occupancy project for the *Smart City Services and Applications* course. My contributions covered the project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and documentation. The presentation records the frontend and backend as partially developed; sensor and ESP32 hardware integration was still pending, and no experimental results are claimed.
+**SmartPark** — an IoT-based parking-occupancy prototype for the *Smart City Services and Applications* course.
+
+<table>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/mdakibrasel/SmartPark">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/SmartPark/main/docs/smartpark-hardware.jpg" alt="SmartPark ESP32 and ultrasonic sensor prototype" width="900">
+      </a>
+      <br><strong>ESP32 and ultrasonic-sensor prototype</strong>
+    </td>
+  </tr>
+</table>
+
+The system uses ultrasonic sensors, an ESP32, FastAPI, SQLite, and a browser dashboard. The ESP32 confirms occupancy readings and sends HTTP POST updates to the backend. FastAPI stores the latest state and transition timestamps, while the dashboard independently calls the API to display current occupancy, occupancy rate, and recent history.
+
+[Repository](https://github.com/mdakibrasel/SmartPark) · [Hardware photo](https://github.com/mdakibrasel/SmartPark/blob/main/docs/smartpark-hardware.jpg) · [ESP32 sketch](https://github.com/mdakibrasel/SmartPark/blob/main/esp32/SmartPark.ino) · [Backend and dashboard](https://github.com/mdakibrasel/SmartPark)
+
+Planned extensions include parking-duration tracking, utilization statistics, and sensor connectivity monitoring. The repository is a local course prototype and does not claim production deployment or hardware-security validation.
 
 ## Research interests
 
