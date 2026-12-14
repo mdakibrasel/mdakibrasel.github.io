@@ -38,16 +38,44 @@ A research project exploring how an LLM-based agent can interact with a robot si
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png" alt="Latest ORBIT ROS cleaning screenshot" width="420">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/01_architecture.svg">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/01_architecture.svg" alt="ORBIT ROS architecture" width="420">
       </a>
-      <br><strong>Latest recorded cleaning screenshot</strong>
+      <br><strong>System architecture</strong>
     </td>
     <td align="center">
-      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/docs/assets/orbit_architecture.svg" alt="ORBIT ROS system architecture" width="420">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/02_live_dashboard.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/02_live_dashboard.png" alt="ORBIT ROS live dashboard" width="420">
       </a>
-      <br><strong>ORBIT ROS architecture</strong>
+      <br><strong>Live operations dashboard</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/03_transfer_results.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/03_transfer_results.png" alt="ORBIT ROS transfer results graph" width="420">
+      </a>
+      <br><strong>Verified transfer results</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/04_safety_obstacle_path.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/04_safety_obstacle_path.png" alt="ORBIT ROS safety obstacle graph" width="420">
+      </a>
+      <br><strong>Obstacle and safety response</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/05_living_room.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/05_living_room.png" alt="ORBIT ROS living room scene" width="420">
+      </a>
+      <br><strong>Webots living-room scene</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/06_cleaning_complete.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/06_cleaning_complete.png" alt="ORBIT ROS cleaning complete" width="420">
+      </a>
+      <br><strong>Cleaning task completion</strong>
     </td>
   </tr>
 </table>
