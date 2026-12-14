@@ -35,6 +35,23 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 *The current work is simulation-based; it has not been validated on a physical robot.*
 
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/04_Task_Execution/clean_house_119/clean_house_119_T001_clean_house_007_after_ok_20261210T010708Z.png" alt="Latest ORBIT ROS cleaning screenshot" width="420">
+      </a>
+      <br><strong>Latest recorded cleaning screenshot</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/docs/assets/orbit_architecture.svg" alt="ORBIT ROS system architecture" width="420">
+      </a>
+      <br><strong>ORBIT ROS architecture</strong>
+    </td>
+  </tr>
+</table>
+
 
 ## Smart City coursework
 
