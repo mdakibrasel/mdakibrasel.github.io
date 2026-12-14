@@ -127,7 +127,15 @@ A research project exploring how an LLM-based agent can interact with a robot si
   <tr>
     <td align="center" colspan="2">
       <a href="https://github.com/mdakibrasel/SmartPark">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/SmartPark/main/docs/smartpark-hardware.jpg" alt="SmartPark ESP32 and ultrasonic sensor prototype" width="900">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/SmartPark/main/docs/smartpark-architecture.svg" alt="SmartPark ESP32, FastAPI, SQLite, and frontend architecture" width="900">
+      </a>
+      <br><strong>SmartPark system architecture</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/mdakibrasel/SmartPark/blob/main/docs/smartpark-hardware.jpg">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/SmartPark/main/docs/smartpark-hardware.jpg" alt="SmartPark ESP32 and ultrasonic-sensor prototype" width="900">
       </a>
       <br><strong>ESP32 and ultrasonic-sensor prototype</strong>
     </td>
