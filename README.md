@@ -110,10 +110,10 @@ A research project exploring how an LLM-based agent can interact with a robot si
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/10_live_full_house.png">
-        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/10_live_full_house.png" alt="Top-down view of the ORBIT ROS house during a live run" width="900">
+      <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/screenshots/profile_gallery/12_house_plan_all_rooms.jpg">
+        <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/screenshots/profile_gallery/12_house_plan_all_rooms.jpg" alt="Top-down plan of the whole ORBIT ROS house: kitchen, bathroom, living room and bedroom, with the NAO on its dock" width="900">
       </a>
-      <br><strong>Live top-down view of the house</strong>
+      <br><strong>The whole house from above: four rooms, NAO on its dock</strong>
     </td>
   </tr>
 </table>
